@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense Tracker — Manandeep</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== HEADER / HERO ==================== -->
+    <header class="hero">
+        <div class="hero-inner">
+            <!-- CSS-only Logo -->
+            <div class="logo">
+                <span class="logo-bar logo-bar-1"></span>
+                <span class="logo-bar logo-bar-2"></span>
+                <span class="logo-bar logo-bar-3"></span>
+                <span class="logo-dot"></span>
+            </div>
+            <h1 class="hero-title">My Expense Tracker</h1>
+            <p class="hero-subtitle">Track your spending and manage your budget efficiently</p>
+            <p class="hero-welcome">Welcome back, <strong>Manandeep</strong>!</p>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN DASHBOARD ==================== -->
+    <main class="dashboard">
+
+        <div class="main-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="main-col">
+
+                <!-- Summary Cards -->
+                <section class="section summary-section" aria-label="Financial Summary">
+                    <h2 class="section-title">Financial Summary</h2>
+                    <div class="summary-row">
+                        <article class="card summary-card summary-card--expenses">
+                            <p class="summary-label">Total Expenses</p>
+                            <p class="summary-value">₹42,850</p>
+                            <p class="summary-desc">12% higher than last month</p>
+                        </article>
+                        <article class="card summary-card summary-card--budget">
+                            <p class="summary-label">Monthly Budget</p>
+                            <p class="summary-value">₹60,000</p>
+                            <p class="summary-desc">You set this on 1st June</p>
+                        </article>
+                        <article class="card summary-card summary-card--category">
+                            <p class="summary-label">Highest Spending</p>
+                            <p class="summary-value">Food</p>
+                            <p class="summary-desc">₹14,200 spent this month</p>
+                        </article>
+                        <article class="card summary-card summary-card--savings">
+                            <p class="summary-label">Savings This Month</p>
+                            <p class="summary-value">₹17,150</p>
+                            <p class="summary-desc">28.5% of your budget</p>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Expense Categories -->
+                <section class="section" aria-label="Expense Categories">
+                    <h2 class="section-title">Expense Categories</h2>
+                    <div class="card category-card">
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--food"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Food</p>
+                                    <p class="category-amount">₹14,200</p>
+                                </div>
+                                <p class="category-percent">47%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill" style="width:47%"></div></div>
+                        </div>
+
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--transport"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Transport</p>
+                                    <p class="category-amount">₹6,500</p>
+                                </div>
+                                <p class="category-percent">22%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill progress-fill--transport" style="width:22%"></div></div>
+                        </div>
+
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--shopping"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Shopping</p>
+                                    <p class="category-amount">₹8,750</p>
+                                </div>
+                                <p class="category-percent">29%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill progress-fill--shopping" style="width:29%"></div></div>
+                        </div>
+
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--entertainment"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Entertainment</p>
+                                    <p class="category-amount">₹4,200</p>
+                                </div>
+                                <p class="category-percent">14%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill progress-fill--entertainment" style="width:14%"></div></div>
+                        </div>
+
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--health"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Health</p>
+                                    <p class="category-amount">₹3,000</p>
+                                </div>
+                                <p class="category-percent">10%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill progress-fill--health" style="width:10%"></div></div>
+                        </div>
+
+                        <div class="category-item">
+                            <div class="category-header">
+                                <div class="category-icon category-icon--bills"></div>
+                                <div class="category-info">
+                                    <p class="category-name">Bills</p>
+                                    <p class="category-amount">₹6,200</p>
+                                </div>
+                                <p class="category-percent">20%</p>
+                            </div>
+                            <div class="progress"><div class="progress-fill progress-fill--bills" style="width:20%"></div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Monthly Overview -->
+                <section class="section" aria-label="Monthly Overview">
+                    <h2 class="section-title">Monthly Overview</h2>
+                    <div class="overview-row">
+                        <article class="card overview-card overview-card--limit">
+                            <div class="overview-icon"></div>
+                            <p class="overview-label">Budget Limit</p>
+                            <p class="overview-value">₹60,000</p>
+                        </article>
+                        <article class="card overview-card overview-card--spent">
+                            <div class="overview-icon overview-icon--spent"></div>
+                            <p class="overview-label">Total Spent</p>
+                            <p class="overview-value">₹42,850</p>
+                        </article>
+                        <article class="card overview-card overview-card--remaining">
+                            <div class="overview-icon overview-icon--remaining"></div>
+                            <p class="overview-label">Remaining</p>
+                            <p class="overview-value">₹17,150</p>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Recent Transactions -->
+                <section class="section" aria-label="Recent Transactions">
+                    <h2 class="section-title">Recent Transactions</h2>
+                    <div class="card transaction-card">
+                        <div class="transaction-list">
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Grocery Store</p>
+                                    <p class="transaction-meta">Food • 5 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--expense">Expense</span>
+                                    <p class="transaction-amount expense">-₹3,200</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Freelance Payment</p>
+                                    <p class="transaction-meta">Income • 4 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--income">Income</span>
+                                    <p class="transaction-amount income">+₹15,000</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Uber Ride</p>
+                                    <p class="transaction-meta">Transport • 4 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--expense">Expense</span>
+                                    <p class="transaction-amount expense">-₹450</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Netflix Subscription</p>
+                                    <p class="transaction-meta">Entertainment • 3 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--expense">Expense</span>
+                                    <p class="transaction-amount expense">-₹649</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Electricity Bill</p>
+                                    <p class="transaction-meta">Bills • 2 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--expense">Expense</span>
+                                    <p class="transaction-amount expense">-₹2,400</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Salary Credit</p>
+                                    <p class="transaction-meta">Income • 1 Jun 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--income">Income</span>
+                                    <p class="transaction-amount income">+₹55,000</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Pharmacy</p>
+                                    <p class="transaction-meta">Health • 31 May 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--expense">Expense</span>
+                                    <p class="transaction-amount expense">-₹1,200</p>
+                                </div>
+                            </div>
+
+                            <div class="transaction-item">
+                                <div class="transaction-details">
+                                    <p class="transaction-title">Online Shopping</p>
+                                    <p class="transaction-meta">Shopping • 30 May 2026</p>
+                                </div>
+                                <div class="transaction-right">
+                                    <span class="badge badge--pending">Pending</span>
+                                    <p class="transaction-amount expense">-₹5,600</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RIGHT COLUMN (SIDEBAR) -->
+            <aside class="side-col">
+
+                <!-- Profile Card -->
+                <section class="section" aria-label="User Profile">
+                    <div class="card profile-card">
+                        <div class="profile-avatar">
+                            <div class="avatar-circle">
+                                <span class="avatar-initial">M</span>
+                            </div>
+                        </div>
+                        <h3 class="profile-name">Manandeep</h3>
+                        <p class="profile-role">Premium Member</p>
+                        <div class="profile-goal">
+                            <p class="goal-label">Monthly Goal</p>
+                            <p class="goal-value">Save ₹20,000</p>
+                            <div class="progress progress--goal"><div class="progress-fill progress-fill--goal" style="width:85%"></div></div>
+                            <p class="goal-percent">85% achieved</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Insights -->
+                <section class="section" aria-label="Quick Insights">
+                    <h2 class="section-title">Quick Insights</h2>
+                    <div class="insights-grid">
+                        <article class="card insight-card">
+                            <p class="insight-label">Biggest Expense</p>
+                            <p class="insight-value">₹5,600</p>
+                            <p class="insight-desc">Online Shopping</p>
+                        </article>
+                        <article class="card insight-card">
+                            <p class="insight-label">Lowest Expense</p>
+                            <p class="insight-value">₹120</p>
+                            <p class="insight-desc">Tea & Snacks</p>
+                        </article>
+                        <article class="card insight-card">
+                            <p class="insight-label">Most Active</p>
+                            <p class="insight-value">Food</p>
+                            <p class="insight-desc">18 transactions</p>
+                        </article>
+                        <article class="card insight-card">
+                            <p class="insight-label">Budget Health</p>
+                            <p class="insight-value">Good</p>
+                            <p class="insight-desc">71% utilized</p>
+                        </article>
+                    </div>
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo logo--small">
+                    <span class="logo-bar logo-bar-1"></span>
+                    <span class="logo-bar logo-bar-2"></span>
+                    <span class="logo-bar logo-bar-3"></span>
+                    <span class="logo-dot"></span>
+                </div>
+                <p class="footer-title">My Expense Tracker</p>
+            </div>
+            <p class="footer-copy">&copy; 2026 Manandeep. All rights reserved.</p>
+            <div class="social-row">
+                <a href="#" class="social-link social-link--twitter" aria-label="Twitter"></a>
+                <a href="#" class="social-link social-link--linkedin" aria-label="LinkedIn"></a>
+                <a href="#" class="social-link social-link--github" aria-label="GitHub"></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
